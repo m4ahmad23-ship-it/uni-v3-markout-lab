@@ -1,0 +1,30 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package and dev tools
+        run: python -m pip install -e ".[dev]"
+      - name: Lint (ruff)
+        run: python -m ruff check src tests
+      - name: Type check (mypy)
+        run: python -m mypy src
+      - name: Unit and integration tests (pytest)
+        run: python -m pytest -v
+      - name: Deterministic end-to-end fixture pipeline + memo verification gate
+        run: |
+          python -m markout_lab.cli demo-fixture --db /tmp/fixture.db --out /tmp/fixture_report
+          python -m markout_lab.cli verify --metrics /tmp/fixture_report/metrics.json --memo /tmp/fixture_report/lp_brief.md
