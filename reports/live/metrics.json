@@ -1,0 +1,190 @@
+{
+  "metadata": {
+    "total_swaps": 1930,
+    "min_block": 26571341,
+    "max_block": 26572339,
+    "min_timestamp": 1796562347,
+    "max_timestamp": 1796574347,
+    "cex_candles": 203
+  },
+  "hourly_volume_fees": [
+    {
+      "pool_label": "ETH-USDC-5bps",
+      "fee_bps": 5.0,
+      "hour_utc": "2026-12-06 13:00",
+      "swap_count": 374,
+      "volume_usdc": 2250421.3,
+      "gross_fee_usdc": 1125.21,
+      "avg_swap_usdc": 6017.17
+    },
+    {
+      "pool_label": "ETH-USDC-30bps",
+      "fee_bps": 30.0,
+      "hour_utc": "2026-12-06 13:00",
+      "swap_count": 53,
+      "volume_usdc": 1614192.65,
+      "gross_fee_usdc": 4842.58,
+      "avg_swap_usdc": 30456.47
+    },
+    {
+      "pool_label": "ETH-USDC-5bps",
+      "fee_bps": 5.0,
+      "hour_utc": "2026-12-06 14:00",
+      "swap_count": 526,
+      "volume_usdc": 3191140.47,
+      "gross_fee_usdc": 1595.57,
+      "avg_swap_usdc": 6066.81
+    },
+    {
+      "pool_label": "ETH-USDC-30bps",
+      "fee_bps": 30.0,
+      "hour_utc": "2026-12-06 14:00",
+      "swap_count": 102,
+      "volume_usdc": 3479832.41,
+      "gross_fee_usdc": 10439.5,
+      "avg_swap_usdc": 34116.0
+    },
+    {
+      "pool_label": "ETH-USDC-5bps",
+      "fee_bps": 5.0,
+      "hour_utc": "2026-12-06 15:00",
+      "swap_count": 465,
+      "volume_usdc": 2666264.39,
+      "gross_fee_usdc": 1333.13,
+      "avg_swap_usdc": 5733.9
+    },
+    {
+      "pool_label": "ETH-USDC-30bps",
+      "fee_bps": 30.0,
+      "hour_utc": "2026-12-06 15:00",
+      "swap_count": 133,
+      "volume_usdc": 6809913.47,
+      "gross_fee_usdc": 20429.74,
+      "avg_swap_usdc": 51202.36
+    },
+    {
+      "pool_label": "ETH-USDC-5bps",
+      "fee_bps": 5.0,
+      "hour_utc": "2026-12-06 16:00",
+      "swap_count": 247,
+      "volume_usdc": 1336596.27,
+      "gross_fee_usdc": 668.3,
+      "avg_swap_usdc": 5411.32
+    },
+    {
+      "pool_label": "ETH-USDC-30bps",
+      "fee_bps": 30.0,
+      "hour_utc": "2026-12-06 16:00",
+      "swap_count": 30,
+      "volume_usdc": 1968518.19,
+      "gross_fee_usdc": 5905.55,
+      "avg_swap_usdc": 65617.27
+    }
+  ],
+  "block_markouts": [
+    {
+      "pool_label": "ETH-USDC-5bps",
+      "fee_bps": 5.0,
+      "total_swaps": 1612,
+      "total_volume_usdc": 9444422.43,
+      "vw_lp_net_1b_bps": 4.14,
+      "vw_lp_net_5b_bps": 3.32,
+      "vw_lp_net_25b_bps": 5.03,
+      "vw_adverse_selection_25b_bps": -0.03
+    },
+    {
+      "pool_label": "ETH-USDC-30bps",
+      "fee_bps": 30.0,
+      "total_swaps": 318,
+      "total_volume_usdc": 13872456.72,
+      "vw_lp_net_1b_bps": 23.87,
+      "vw_lp_net_5b_bps": 21.53,
+      "vw_lp_net_25b_bps": 16.12,
+      "vw_adverse_selection_25b_bps": 13.88
+    }
+  ],
+  "tx_index_toxic_flow": [
+    {
+      "pool_label": "ETH-USDC-30bps",
+      "block_slot": "top_of_block (0-3)",
+      "swap_count": 13,
+      "volume_usdc": 606330.94,
+      "volume_share_pct": 4.4,
+      "vw_lp_net_5b_bps": 27.96,
+      "vw_lp_net_cex_1m_bps": 20.21
+    },
+    {
+      "pool_label": "ETH-USDC-30bps",
+      "block_slot": "mid_block (4-10)",
+      "swap_count": 15,
+      "volume_usdc": 425469.61,
+      "volume_share_pct": 3.1,
+      "vw_lp_net_5b_bps": 20.83,
+      "vw_lp_net_cex_1m_bps": 11.7
+    },
+    {
+      "pool_label": "ETH-USDC-30bps",
+      "block_slot": "rest_of_block (>10)",
+      "swap_count": 290,
+      "volume_usdc": 12840656.17,
+      "volume_share_pct": 92.6,
+      "vw_lp_net_5b_bps": 21.25,
+      "vw_lp_net_cex_1m_bps": 17.6
+    },
+    {
+      "pool_label": "ETH-USDC-5bps",
+      "block_slot": "top_of_block (0-3)",
+      "swap_count": 96,
+      "volume_usdc": 961697.81,
+      "volume_share_pct": 10.2,
+      "vw_lp_net_5b_bps": 8.35,
+      "vw_lp_net_cex_1m_bps": 7.31
+    },
+    {
+      "pool_label": "ETH-USDC-5bps",
+      "block_slot": "mid_block (4-10)",
+      "swap_count": 125,
+      "volume_usdc": 611676.95,
+      "volume_share_pct": 6.5,
+      "vw_lp_net_5b_bps": -1.02,
+      "vw_lp_net_cex_1m_bps": -0.95
+    },
+    {
+      "pool_label": "ETH-USDC-5bps",
+      "block_slot": "rest_of_block (>10)",
+      "swap_count": 1391,
+      "volume_usdc": 7871047.67,
+      "volume_share_pct": 83.3,
+      "vw_lp_net_5b_bps": 3.04,
+      "vw_lp_net_cex_1m_bps": 2.41
+    }
+  ],
+  "cex_lvr_comparison": [
+    {
+      "pool_label": "ETH-USDC-5bps",
+      "fee_bps": 5.0,
+      "total_swaps": 1612,
+      "cex_matched_swaps": 1612,
+      "total_volume_usdc": 9444422.43,
+      "gross_fee_usdc": 4722.21,
+      "vw_lp_net_t0_bps": 3.39,
+      "vw_lp_net_1m_bps": 2.69,
+      "vw_lp_net_5m_bps": 5.47,
+      "est_net_lp_pnl_1m_usdc": 2542.34,
+      "toxic_volume_share_1m_pct": 47.1
+    },
+    {
+      "pool_label": "ETH-USDC-30bps",
+      "fee_bps": 30.0,
+      "total_swaps": 318,
+      "cex_matched_swaps": 318,
+      "total_volume_usdc": 13872456.72,
+      "gross_fee_usdc": 41617.37,
+      "vw_lp_net_t0_bps": 20.21,
+      "vw_lp_net_1m_bps": 17.54,
+      "vw_lp_net_5m_bps": 20.1,
+      "est_net_lp_pnl_1m_usdc": 24328.33,
+      "toxic_volume_share_1m_pct": 36.0
+    }
+  ]
+}
